@@ -1,0 +1,37 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Show or hide the speed cap cards"
+msgstr "Показывать или скрывать панели ограничения скорости"
+
+msgid "Attack cap"
+msgstr "Предел атаки"
+
+msgid "The fastest an attack may play once it reached the game's 1.2 cap."
+msgstr "Самая быстрая атака может сыграть, как только она достигнет игры. 1.2 Кэп."
+
+msgid "Block cap"
+msgstr "Предел блока"
+
+msgid "The fastest a block may play once it reached the game's cap."
+msgstr "Максимальная скорость блока после достижения игрового предела."
+
+msgid "Card language"
+msgstr "Язык карт"
+
+msgid "Hide the cards"
+msgstr "Спрячь карты"
+
+msgid "The toggle key (Ctrl+Shift+J by default, Controls page) shows and hides them too."
+msgstr "Ключ для переключения ()Ctrl+Shift+J По умолчанию страница «Контроль» показывает и скрывает их."
+
+msgid "Attack Cap UNLIMITED"
+msgstr "Нападение на Кап неограниченный"
+
+msgid "Block Cap UNLIMITED"
+msgstr "Неограниченный блок-кап"
+
+msgid "<< Toggle key: press new key (Esc to cancel) <<"
+msgstr "<< Toggle key: нажмите новый ключ (Esc to cancel) <<"

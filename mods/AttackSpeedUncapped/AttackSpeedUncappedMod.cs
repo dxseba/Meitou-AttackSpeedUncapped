@@ -16,6 +16,7 @@ public sealed class AttackSpeedUncappedMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         bool chinese = context.Language.StartsWith("zh", StringComparison.OrdinalIgnoreCase);
         Settings.Language = chinese ? SpeedCapSettings.Chinese : SpeedCapSettings.English;
         var group = context.AddSettings(Settings);
